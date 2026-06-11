@@ -1,4 +1,4 @@
-# AI-Powered Mock Interview & Recruitment Platform
+# AI-Powered Mock Interview 
 
 This repository contains a MERN-stack AI mock interview and recruitment platform designed for candidates and recruiters.
 
@@ -40,5 +40,3 @@ This repository contains a MERN-stack AI mock interview and recruitment platform
 4. Start the frontend:
    - `npm run dev`
 
-## Documentation
-See the `docs/` folder for SRS, architecture, ER diagrams, API design, deployment workflow, and future scope.
