@@ -1,4 +1,4 @@
-# AI-Powered Mock Interview 
+# AI-Mock Interview 
 
 This repository contains a MERN-stack AI mock interview and recruitment platform designed for candidates and recruiters.
 
